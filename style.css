@@ -1,0 +1,55 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color:lightgrey;
+}
+
+header{
+    background:url(../anini.jpg);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.container{
+    background: url(../naya.jpeg) no-repeat center ;
+
+background-size: cover;
+}
+
+nav{
+    background:#2200ffd6;
+    padding:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgb(3, 3, 3);
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    margin:15px;
+}
+
+nav a:hover{
+    color:white;
+}
+
+.container{
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    margin:25px 0;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0, 0, 0, 0.971);
+}
+
+footer{
+    background:#bcc3bb;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
